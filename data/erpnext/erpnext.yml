@@ -1,0 +1,13 @@
+name: "ERPNext"
+description: "ERPNext is an open-source ERP platform with payroll, accounting, HR, and inventory modules for small and medium businesses. It supports employee salary structures, tax calculations, and payslip generation. The community edition is free to self-host; a hosted version is also offered."
+source_url: "https://erpnext.com/"
+category: "Open Source"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "erp"
+  - "payroll"
+  - "hr"
+icon_url: "https://icons.duckduckgo.com/ip3/erpnext.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://erpnext.com/>\n- Repository: <https://github.com/frappe/erpnext>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-11-21 16:41"

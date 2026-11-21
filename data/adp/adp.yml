@@ -1,0 +1,13 @@
+name: "ADP"
+description: "ADP provides payroll, HR, and workforce management solutions for businesses of all sizes, including global payroll services. Its platforms include ADP Run for small businesses and Workforce Now for mid-market and enterprise clients. Pricing is custom and typically quote-based."
+source_url: "https://www.adp.com/"
+category: "Payroll Software"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "global-payroll"
+  - "peo"
+icon_url: "https://icons.duckduckgo.com/ip3/www.adp.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.adp.com/>\n"
+updated_at: "2026-11-21 16:41"

@@ -1,0 +1,13 @@
+name: "TimeTrex"
+description: "TimeTrex is a workforce management and payroll software with time tracking, scheduling, and payroll processing. It offers a free community edition and paid professional editions with additional features. It can be self-hosted or used as a cloud service."
+source_url: "https://www.timetrex.com/"
+category: "Open Source"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "time-tracking"
+  - "payroll"
+  - "workforce-management"
+icon_url: "https://icons.duckduckgo.com/ip3/www.timetrex.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.timetrex.com/>\n"
+updated_at: "2026-11-21 16:41"

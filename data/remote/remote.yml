@@ -1,0 +1,13 @@
+name: "Remote"
+description: "Remote is an employer-of-record and global HR platform that helps companies hire, pay, and manage international teams. It handles local payroll, taxes, benefits, and compliance in dozens of countries. Pricing is per employee per month with tiered plans."
+source_url: "https://remote.com/"
+category: "Employer of Record (EOR)"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "global-payroll"
+  - "compliance"
+icon_url: "https://icons.duckduckgo.com/ip3/remote.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://remote.com/>\n"
+updated_at: "2026-11-21 16:41"

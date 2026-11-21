@@ -1,0 +1,31 @@
+company_name: "Awesome Payroll"
+content_table: true
+item_name: Item
+items_name: Items
+paging_mode: paging
+copyright_year: 2026
+name: "Awesome Payroll"
+initial_prompt: "A curated directory of payroll software, global payroll, employer-of-record (EOR) and contractor-payment platforms. Include products such as Gusto, ADP, Paychex, Rippling, Deel, Remote, Oyster, Papaya Global, Justworks, OnPay, Multiplier, Check, plus other notable commercial and open-source options. Categories: Payroll Software, Global Payroll, Employer of Record (EOR), Contractor Payments, Payroll APIs, Open Source. For every item capture the official website, a short factual description, pricing model (free, freemium, paid, open source), deployment (cloud or self-hosted), key features and integrations."
+providers:
+  ai: openrouter
+  search: tavily
+  pipeline: agent-pipeline
+  contentExtractor: local-content-extractor
+website_repo: "ever-works/awesome-payroll-website"
+company_website: "https://payroll.ever.works"
+settings:
+  categories_enabled: true
+  companies_enabled: true
+  tags_enabled: true
+  collections_enabled: true
+  surveys_enabled: true
+  import_enabled: false
+  export_enabled: false
+  import_max_rows: 500
+pagination:
+  type: standard
+  itemsPerPage: 12
+custom_menu:
+  header: []
+  footer: []
+version: 0.1.0

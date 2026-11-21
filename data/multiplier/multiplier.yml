@@ -1,0 +1,13 @@
+name: "Multiplier"
+description: "Multiplier is an employer-of-record platform that enables businesses to hire and pay international employees and contractors without setting up local entities. It manages payroll, benefits, and compliance across 150+ countries. Pricing is per employee or contractor per month."
+source_url: "https://www.multiplier.ai/"
+category: "Employer of Record (EOR)"
+tags:
+  - "paid"
+  - "enterprise"
+  - "api"
+  - "contractor-payments"
+  - "global-payroll"
+icon_url: "https://icons.duckduckgo.com/ip3/www.multiplier.ai.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.multiplier.ai/>\n"
+updated_at: "2026-11-21 16:41"

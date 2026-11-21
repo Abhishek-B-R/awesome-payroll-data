@@ -1,0 +1,62 @@
+- id: paid
+  name: "Paid"
+- id: api
+  name: "API"
+- id: payroll-tax
+  name: "Payroll Tax"
+- id: benefits
+  name: "Benefits"
+- id: enterprise
+  name: "Enterprise"
+- id: global-payroll
+  name: "Global Payroll"
+- id: peo
+  name: "PEO"
+- id: hr
+  name: "HR"
+- id: hris
+  name: "HRIS"
+- id: it-management
+  name: "IT Management"
+- id: eor
+  name: "EOR"
+- id: contractor-payments
+  name: "Contractor Payments"
+- id: compliance
+  name: "Compliance"
+- id: distributed-teams
+  name: "Distributed Teams"
+- id: payroll-payments
+  name: "Payroll Payments"
+- id: small-business
+  name: "Small Business"
+- id: accounting-integrations
+  name: "Accounting Integrations"
+- id: embedded-payroll
+  name: "Embedded Payroll"
+- id: developer-tools
+  name: "Developer Tools"
+- id: hcm
+  name: "HCM"
+- id: workforce-management
+  name: "Workforce Management"
+- id: freemium
+  name: "Freemium"
+- id: accounting
+  name: "Accounting"
+- id: self-service-payroll
+  name: "Self-Service Payroll"
+- id: immigration
+  name: "Immigration"
+- id: latin-america
+  name: "Latin America"
+- id: open-source
+  name: "Open Source"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: erp
+  name: "ERP"
+- id: payroll
+  name: "Payroll"
+- id: time-tracking
+  name: "Time Tracking"

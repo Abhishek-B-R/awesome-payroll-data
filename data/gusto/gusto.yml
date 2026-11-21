@@ -1,0 +1,12 @@
+name: "Gusto"
+description: "Gusto is a cloud-based payroll, benefits, and HR platform for small and medium-sized businesses in the United States. It automates payroll tax filings, employee onboarding, and health insurance administration. Pricing is subscription-based with tiered monthly fees."
+source_url: "https://gusto.com/"
+category: "Payroll Software"
+tags:
+  - "paid"
+  - "api"
+  - "payroll-tax"
+  - "benefits"
+icon_url: "https://icons.duckduckgo.com/ip3/gusto.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://gusto.com/>\n"
+updated_at: "2026-11-21 16:41"

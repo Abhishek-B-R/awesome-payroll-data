@@ -1,0 +1,12 @@
+- id: payroll-software
+  name: "Payroll Software"
+- id: global-payroll
+  name: "Global Payroll"
+- id: employer-of-record-eor
+  name: "Employer of Record (EOR)"
+- id: contractor-payments
+  name: "Contractor Payments"
+- id: payroll-apis
+  name: "Payroll APIs"
+- id: open-source
+  name: "Open Source"

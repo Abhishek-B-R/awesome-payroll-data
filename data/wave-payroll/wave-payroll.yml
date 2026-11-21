@@ -1,0 +1,12 @@
+name: "Wave Payroll"
+description: "Wave is a financial software platform for small businesses that includes free accounting and paid payroll services in the United States and Canada. Payroll features include tax calculations, direct deposit, and year-end forms. Payroll is a paid add-on to the free accounting product."
+source_url: "https://www.waveapps.com/"
+category: "Payroll Software"
+tags:
+  - "freemium"
+  - "paid"
+  - "small-business"
+  - "accounting"
+icon_url: "https://icons.duckduckgo.com/ip3/www.waveapps.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.waveapps.com/>\n"
+updated_at: "2026-11-21 16:41"
